@@ -5,7 +5,10 @@ Site estático da WebCore (HTML, CSS e JavaScript puros, sem build). Tecnologia 
 ## Estrutura
 
 ```
-index.html          página única (site + páginas legais acessadas pelo rodapé)
+index.html          página institucional + páginas legais acessadas pelo rodapé
+solucoes/dojo/      landing page comercial WebCore Dojo
+solucoes/barber/    landing page comercial WebCore Barber
+solucoes/commerce/  landing page comercial WebCore Commerce
 og-webcore.png      imagem de pré-visualização (Open Graph, 1200x630)
 assets/img/         logo, espiral do topo, ícones e imagens dos cards
 assets/video/       vídeos dos projetos (Kah Buquês e Tamandaré Burguer)
@@ -49,3 +52,7 @@ Sem terminal: no repositório, clique em **Add file → Upload files** e arraste
 - **Cores:** azul-marinho `#0F172A`, azul vibrante `#2563EB`, branco `#FFFFFF` e cinza claro `#F8FAFC`.
 
 Todos os direitos reservados © WebCore.
+
+## Soluções comerciais
+
+As três landing pages são servidas pelo próprio site, sem depender de acesso às prévias privadas. A marca e os links no rodapé retornam à seção de soluções. Alterações futuras nas prévias originais precisam ser sincronizadas com suas respectivas pastas neste repositório.
