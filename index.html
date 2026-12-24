@@ -388,6 +388,15 @@ footer .logo img{height:34px}footer .logo{font-size:22px}footer .logo small{font
 @media(max-width:370px){.wrap{padding-inline:17px}.hero h1{font-size:34px}.solution-card{grid-template-columns:37% minmax(0,1fr);gap:7px;padding:6px}.solution-card .solution-action{font-size:11px}.solution-card p{font-size:12px}.hero-benefits div{font-size:10px}}
 @media(min-width:821px) and (max-width:1180px){.cta{padding-inline:28px}.cta .cwrap{padding:28px}}
 
+
+/* Visuais estáticos do site e sistema reais D’França; preserva a animação dos dispositivos. */
+.hero .device-preview{position:relative;overflow:hidden;pointer-events:none;background:#101515}
+.device-screen .device-preview{aspect-ratio:16/10;border-radius:4px}
+.device-phone .device-preview{height:100%;width:100%;border-radius:14px;background:#15120f}
+.device-preview iframe{position:absolute;top:0;left:0;border:0;max-width:none;display:block;transform-origin:top left;visibility:hidden;pointer-events:none}
+.device-preview.is-ready iframe{visibility:visible}
+.device-phone:after{z-index:2}
+@media(max-width:820px){.device-phone .device-preview{border-radius:10px}}
 </style>
 </head>
 <body>
@@ -401,10 +410,10 @@ footer .logo img{height:34px}footer .logo{font-size:22px}footer .logo small{font
 <main id="topo">
 <div class="hero"><div class="wrap">
 <div class="txt"><span class="hero-pill">Sistemas • Sites • E-commerce</span><h1>Tecnologia que <span>impulsiona</span> negócios.</h1><p>Sites, sistemas na nuvem e automações para organizar a sua operação, aumentar a produtividade e oferecer a melhor experiência para os seus clientes.</p></div>
-<div class="hero-showcase" aria-label="Projetos reais desenvolvidos pela WebCore">
+<div class="hero-showcase" aria-label="Site e sistema de gestão da D’França Barbearia, com dados demonstrativos no painel">
 <div class="showcase-glow"></div>
-<div class="device-laptop"><div class="device-screen"><img src="solucoes/dojo/assets/336fc507160318.webp" alt="Captura real anonimizada do painel de gestão esportiva" fetchpriority="high"></div><div class="device-base"></div></div>
-<div class="device-phone"><img src="solucoes/barber/assets/3d2a2dfe4d32ac.webp" alt="Recorte da página real da D’França Barbearia" fetchpriority="high"></div>
+<div class="device-laptop"><div class="device-screen"><div class="device-preview" data-view-width="1440" data-view-height="900"><iframe src="assets/visual/dfranca-dashboard-visual.html" title="Painel administrativo real D’França — Gestão PRO, com dados demonstrativos" sandbox="" scrolling="no" tabindex="-1" loading="eager"></iframe></div></div><div class="device-base"></div></div>
+<div class="device-phone"><div class="device-preview" data-view-width="390" data-view-height="780"><iframe src="assets/visual/dfranca-mobile-visual.html" title="Site real da D’França Barbearia em tamanho de celular" sandbox="" scrolling="no" tabindex="-1" loading="eager"></iframe></div></div>
 </div>
 <div class="actions"><a class="btn" href="#contato" data-wa><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.3-4.7a9 9 0 1 1 3.4 3.4z"/><path d="M9 7c-2 1-1 4 1 6s5 3 6 1l-2-1.3-1 1c-2-1-3-2-4-4l1-1z"/></svg><span>Solicitar orçamento</span><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a><a class="btn ghost" href="#solucoes"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m10 8 6 4-6 4z"/></svg><span>Conheça nossas soluções</span></a></div>
 <div class="hero-benefits"><div><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3c4-2 8-1 8-1s1 4-1 8l-7 7-6-6zM7 11H4l-2 5 5 1M13 17v3l-5 2-1-5M5 19l-3 3"/><circle cx="16" cy="7" r="2"/></svg><span>Mais<br>organização</span></div><div><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><rect x="6" y="13" width="3" height="5" rx="1"/><rect x="11" y="9" width="3" height="9" rx="1"/><rect x="16" y="5" width="3" height="13" rx="1"/></svg><span>Mais<br>resultados</span></div><div><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 3.5 6v6c0 4.5 3.4 7.8 8.5 10 5.1-2.2 8.5-5.5 8.5-10V6z"/><path d="m8 12 3 3 5-6"/></svg><span>Mais<br>segurança</span></div><div><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13v-2a9 9 0 0 1 18 0v2M21 17c0 3-3 4-6 4"/><rect x="2" y="11" width="5" height="7" rx="2"/><rect x="17" y="11" width="5" height="7" rx="2"/></svg><span>Suporte<br>especializado</span></div></div>
@@ -555,6 +564,8 @@ new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting
 
 (function(){var btn=document.querySelector('.menu-toggle'),n=document.getElementById('main-navigation');if(!btn||!n)return;function open(v){btn.setAttribute('aria-expanded',String(v));btn.setAttribute('aria-label',v?'Fechar menu':'Abrir menu');n.classList.toggle('is-open',v)}btn.addEventListener('click',function(){open(btn.getAttribute('aria-expanded')!=='true')});n.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){open(false)})});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&btn.getAttribute('aria-expanded')==='true'){open(false);btn.focus()}})})();
 if(matchMedia('(min-width: 821px)').matches)document.querySelector('.contact-form').open=true;
+
+(function(){function fit(el){var f=el.querySelector('iframe'),w=+el.dataset.viewWidth,h=+el.dataset.viewHeight;if(!el.clientWidth||!el.clientHeight)return;var scale=Math.max(el.clientWidth/w,el.clientHeight/h);f.style.width=w+'px';f.style.height=h+'px';f.style.transform='translateX('+Math.round((el.clientWidth-w*scale)/2)+'px) scale('+scale+')';el.classList.add('is-ready')}var views=[].slice.call(document.querySelectorAll('.device-preview'));views.forEach(function(el){fit(el);if('ResizeObserver' in window)new ResizeObserver(function(){fit(el)}).observe(el)});window.addEventListener('resize',function(){views.forEach(fit)})})();
 </script>
 </body>
 </html>
